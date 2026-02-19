@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<script type="text/javascript" nonce="93ca0b8454734ae58e89cf4466f" src="//local.adguard.org?ts=1771500247722&amp;type=content-script&amp;dmn=ramazonmuborakbolsin.netlify.app&amp;pth=%2F&amp;app=chrome.exe&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=0"></script>
+<script type="text/javascript" nonce="93ca0b8454734ae58e89cf4466f" src="//local.adguard.org?ts=1771500247722&amp;name=AdGuard%20Assistant&amp;name=AdGuard%20Extra&amp;name=AdGuard%20Popup%20Blocker&amp;type=user-script"></script></head>
+<body>
+    <!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ramazon Muborak 2026</title>
+    <style>
+        @import url('https://fonts.googleapis.com');
+
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+        body, html {
+            margin: 0; padding: 0; width: 100%; height: 100%;
+            background: #020617; 
+            font-family: 'Poppins', sans-serif;
+            display: flex; justify-content: center; align-items: center;
+            overflow: hidden;
+        }
+
+        /* 1. KARTA TASHQARISIDAGI YULDUZLAR */
+        #outer-stars {
+            position: absolute; width: 100%; height: 100%;
+            z-index: 1; pointer-events: none;
+        }
+
+        .star {
+            position: absolute; background: white; border-radius: 50%;
+            opacity: 0; animation: twinkle var(--duration) infinite ease-in-out;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.1; transform: scale(1); }
+            50% { opacity: 0.8; transform: scale(1.3); box-shadow: 0 0 8px white; }
+        }
+
+        /* 2. ASOSIY KARTA */
+        .card {
+            position: relative; z-index: 10;
+            width: 90%; max-width: 380px;
+            padding: 50px 25px 40px;
+            background: #111827; 
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            border-radius: 45px;
+            text-align: center;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.9);
+            overflow: hidden;
+        }
+
+        /* OSILIB TURGAN CHIROQLAR */
+        .lantern-wrapper {
+            position: absolute;
+            top: 0;
+            height: 100px;
+            width: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            animation: swing 3.5s infinite ease-in-out;
+            transform-origin: top center;
+            z-index: 5;
+        }
+
+        /* Chiroq osilgan ip */
+        .rope {
+            width: 1px;
+            height: 50px;
+            background: linear-gradient(to bottom, transparent, #fbbf24);
+        }
+
+        .lantern-svg {
+            width: 35px;
+            height: 45px;
+            fill: #fbbf24;
+            filter: drop-shadow(0 0 10px #fbbf24);
+        }
+
+        .l-left { left: 40px; }
+        .l-right { right: 40px; animation-delay: 0.7s; }
+
+        @keyframes swing {
+            0%, 100% { transform: rotate(-6deg); }
+            50% { transform: rotate(6deg); }
+        }
+
+        .moon {
+            font-size: clamp(60px, 15vw, 75px); 
+            filter: drop-shadow(0 0 20px #fbbf24);
+            margin-top: 10px;
+            margin-bottom: 5px;
+            display: inline-block;
+            animation: float 4s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        h1 {
+            font-family: 'Amiri', serif;
+            font-size: clamp(2.5rem, 10vw, 3.2rem); 
+            margin: 5px 0;
+            color: #fbbf24;
+            background: linear-gradient(to bottom, #fde68a, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .label {
+            color: #fbbf24;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .wish-text {
+            color: #d1d5db;
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 35px;
+            font-weight: 300;
+        }
+
+        .btn-open {
+            background: linear-gradient(45deg, #bf953f, #fcf6ba, #b38728);
+            color: #022c22;
+            border: none;
+            padding: 16px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            width: 100%;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            transition: 0.3s;
+        }
+
+        .btn-open:active { transform: scale(0.96); }
+
+        #hidden-part {
+            display: none;
+            margin-top: 25px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 25px;
+            animation: slideUp 0.8s ease-out;
+        }
+
+        @keyframes slideUp { 
+            from { opacity: 0; transform: translateY(20px); } 
+            to { opacity: 1; transform: translateY(0); } 
+        }
+
+        .signature {
+            color: #fbbf24;
+            font-family: 'Amiri', serif;
+            font-size: 2.5rem;
+            margin: 10px 0;
+        }
+        
+        .symbols {
+            color: #fbbf24;
+            font-size: 1.6rem;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="outer-stars"></div>
+
+    <div class="card">
+        <!-- Chap tomondagi osilgan chiroq -->
+        <div class="lantern-wrapper l-left">
+            <div class="rope"></div>
+            <svg class="lantern-svg" viewBox="0 0 24 24">
+                <path d="M12 2l1.5 2h-3L12 2zm-5 4h10v11l-2 2H9l-2-2V6zm3 3v6h4V9h-4z""")/>>
+            </svg>
+        </div>
+
+        <!-- O'ng tomondagi osilgan chiroq -->
+        <div class="lantern-wrapper l-right">
+            <div class="rope"></div>
+            <svg class="lantern-svg" viewBox="0 0 24 24">
+                <path d="M12 2l1.5 2h-3L12 2zm-5 4h10v11l-2 2H9l-2-2V6zm3 3v6h4V9h-4z""")/>>
+            </svg>
+        </div>
+
+        <div class="moon">🌙</div>
+        <h1>Ramazon</h1>
+        <span class="label">Muborak Bo'lsin</span>
+        
+        <p class="wish-text">
+            Alloh xonadoningizga tinchlik, dasturxoningizga baraka va qalbingizga hidoyat ato etsin. Tutgan ro'zalaringiz qabul bo'lsin!
+        </p>
+
+        <button class="btn-open" id="actionBtn" onclick="openMagic()">DUONI OCHISH ✨</button>
+
+        <div id="hidden-part">
+            <p style="color: #9ca3af; font-style: italic; font-size: 1rem; margin: 0;">Samimiy niyatlar bilan:</p>
+            <div class="signature">Azizbek</div>
+            <div class="symbols">
+                <span>✨</span><span>🕌</span><span>✨</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net"></script>
+    <script>
+        // TASHQARIDAGI YULDUZLAR
+        const starField = document.getElementById('outer-stars');
+        for (let i = 0; i < 130; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            const size = Math.random() * 3 + 'px';
+            star.style.width = size;
+            star.style.height = size;
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.setProperty('--duration', Math.random() * 3 + 2 + 's');
+            star.style.animationDelay = Math.random() * 5 + 's';
+            starField.appendChild(star);
+        }
+
+        function openMagic() {
+            document.getElementById('hidden-part').style.display = 'block';
+            document.getElementById('actionBtn').style.display = 'none';
+
+            confetti({
+                particleCount: 150,
+                spread: 75,
+                origin: { y: 0.75 },
+                colors: ['#fbbf24', '#ffffff', '#DAA520']
+            });
+        }
+    </script>
+</body>
+</html>
+
+</body>
+</html>
